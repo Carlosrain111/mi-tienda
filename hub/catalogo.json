@@ -1,0 +1,157 @@
+[
+  {
+    "nombre": "Jellyfin TV",
+    "categoria": "Vídeo y juegos",
+    "descripcion": "Ve en la tele las películas, series y música que guardas en tu propio servidor Jellyfin.",
+    "imagen": "https://f-droid.org/repo/org.jellyfin.androidtv/en-US/icon_WNAOP6fEejq3JZi4eaiyummteKMOE_-M95RYCVQtFro=.png",
+    "apk": "https://f-droid.org/repo/org.jellyfin.androidtv_200299.apk",
+    "paquete": "org.jellyfin.androidtv",
+    "version": 200299
+  },
+  {
+    "nombre": "Moonlight",
+    "categoria": "Vídeo y juegos",
+    "descripcion": "Juega en la tele o el móvil a los juegos de tu PC.",
+    "imagen": "https://f-droid.org/repo/com.limelight/en-US/icon_DJmnYRYXcS7g8UuiucuAUAvcERFj-WviJRJbXb1Hkmg=.png",
+    "apk": "https://f-droid.org/repo/com.limelight_315.apk",
+    "paquete": "com.limelight",
+    "version": 315
+  },
+  {
+    "nombre": "Stremio",
+    "categoria": "Vídeo y juegos",
+    "descripcion": "Organiza las películas, series y canales que sigues y los reproduce desde los complementos que tú añadas.",
+    "imagen": "https://www.stremio.com/website/stremio-purple-small.png",
+    "apk": "https://dl.strem.io/android/v2.3.2-android/com.stremio.one-2.3.2-7145730-arm64-v8a.apk",
+    "apkTv": "https://dl.strem.io/android/v1.10.4-androidTV/com.stremio.one-1.10.4-31048580-armeabi-v7a.apk",
+    "paquete": "com.stremio.one",
+    "version": 7145730,
+    "versionTv": 31048580
+  },
+  {
+    "nombre": "Wiseplay",
+    "categoria": "Vídeo y juegos",
+    "descripcion": "Reproductor de vídeo para tus archivos y tus propias listas M3U.",
+    "imagen": "https://wiseplay.tv/wp-content/uploads/2019/03/cropped-favicon-192x192.png",
+    "apk": "https://static.wiseplay.tv/files/wiseplay-latest.apk",
+    "apkTv": "https://static.wiseplay.tv/files/wiseplay-tv-latest.apk",
+    "paquete": "com.wiseplay"
+  },
+  {
+    "nombre": "F-Droid",
+    "categoria": "Herramientas",
+    "descripcion": "Catálogo de apps gratuitas y de código abierto.",
+    "imagen": "https://f-droid.org/repo/org.fdroid.fdroid/en-US/icon_0slNR8J9edqDZDoyWABFZrqQONU9EyiNVwM6B3Jui_Q=.png",
+    "apk": "https://f-droid.org/repo/org.fdroid.fdroid_2000053.apk",
+    "paquete": "org.fdroid.fdroid",
+    "version": 2000053
+  },
+  {
+    "nombre": "MediaHub Player",
+    "categoria": "Sin descarga",
+    "descripcion": "Reproductor multimedia versátil para organizar y visualizar tu catálogo personal de vídeos locales o en red. Inicia sesión en el menú lateral.",
+    "imagen": "https://cdn-www.bluestacks.com/bs-images/Icon_xyz.netfly.jpg"
+  },
+  {
+    "nombre": "NetGuard VPN",
+    "categoria": "Sin descarga",
+    "descripcion": "Herramienta de privacidad y cifrado de red para proteger tu conexión y mejorar la estabilidad del tráfico.",
+    "imagen": "https://play-lh.googleusercontent.com/QeDg46ts4oHQxpx03egAQ9F9PLTbtKQUh2LObXrylexydDHje6UKKQbw3eo6F0HlbWMT"
+  },
+  {
+    "nombre": "Guía TV Pública",
+    "categoria": "Sin descarga",
+    "descripcion": "Acceso a emisiones en abierto y contenido de dominio público de la televisión nacional.",
+    "imagen": "https://play-lh.googleusercontent.com/kRmSL0h3PGlunOPmjznFpFLNsVwSq6TF-zxINmHnD5RIXuohFZsPU88P6Vw-f80Bs6qbITzyMbWbS_5LL_z_WZw=w240-h480-rw"
+  },
+  {
+    "nombre": "Marcadores Deportivos",
+    "categoria": "Sin descarga",
+    "descripcion": "Seguimiento de resultados, estadísticas y cobertura deportiva con soporte para selección de reproductor externo.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn9N7KwkNlq_68qFMtTCk5dittlu3KTykZ1w&s"
+  },
+  {
+    "nombre": "InfoDeporte TV",
+    "categoria": "Sin descarga",
+    "descripcion": "Aplicación de noticias, calendarios y seguimiento de eventos deportivos compatible con reproductores externos.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5IbQSp1_NL9wbqgLlLphN9IkxfBDzAxo6UA&s"
+  },
+  {
+    "nombre": "Canales Abiertos",
+    "categoria": "Sin descarga",
+    "descripcion": "Directorio colaborativo de canales de televisión y radio que emiten de forma gratuita y oficial en abierto.",
+    "imagen": "https://play-lh.googleusercontent.com/xABFSEF3L4NzA_jJd4jv-ikF_sopZ2vh2ujYj4zDua9w00vsmXkL_Qnw4VyV-42EtO-L"
+  },
+  {
+    "nombre": "CineLocal Player",
+    "categoria": "Sin descarga",
+    "descripcion": "Reproductor y gestor de contenido multimedia diseñado específicamente para pantallas de televisión.",
+    "imagen": "https://meta-q.cdn.bubble.io/f1746552511894x539145435091127550/StreamFlix.png"
+  },
+  {
+    "nombre": "Agenda Deportiva Live",
+    "categoria": "Sin descarga",
+    "descripcion": "Seguimiento de eventos deportivos y horarios en directo con soporte para conexiones seguras.",
+    "imagen": "https://apkmb.com/wp-content/uploads/2026/04/RBLive77.webp"
+  },
+  {
+    "nombre": "Noticias y Deportes",
+    "categoria": "Sin descarga",
+    "descripcion": "Portal informativo con resúmenes, resultados y actualidad de diversas disciplinas deportivas.",
+    "imagen": ""
+  },
+  {
+    "nombre": "Estadísticas Fútbol",
+    "categoria": "Sin descarga",
+    "descripcion": "Seguimiento de partidos, clasificaciones y datos deportivos en tiempo real.",
+    "imagen": "https://liteapks.com/wp-content/uploads/2025/12/fctv33.webp"
+  },
+  {
+    "nombre": "Catálogo Cine Social",
+    "categoria": "Sin descarga",
+    "descripcion": "Comunidad para descubrir, puntuar y organizar listas de películas y series mediante un sistema de puntos desde el móvil.",
+    "imagen": "https://img.utdstc.com/screen/d02/860/d02860cd3486ba1eff8cf8f7a09b910aa87c4dbcb0484388dcde79f19838dd2f:600"
+  },
+  {
+    "nombre": "Gestor de Enlaces Media",
+    "categoria": "Sin descarga",
+    "descripcion": "Lector y organizador de enlaces multimedia con actualización automática compatible con reproductores externos.",
+    "imagen": "https://arena4viewer.es/wp-content/uploads/arenarviewer.png"
+  },
+  {
+    "nombre": "Cultura Anime TV",
+    "categoria": "Sin descarga",
+    "descripcion": "Reproductor y directorio de animación japonesa con soporte para múltiples fuentes externas configurables.",
+    "imagen": "https://i.redd.it/kevwmnxsnmte1.jpeg"
+  },
+  {
+    "nombre": "Motor de Vídeo P2P",
+    "categoria": "Sin descarga",
+    "descripcion": "Reproductor de vídeo y motor de transmisión multimedia de alta eficiencia para contenido propio.",
+    "imagen": "https://play-lh.googleusercontent.com/daJbjIyFdJ_pMOseXNyfZuy2mKOskuelsyUyj6AcGb0rV0sJS580ViqOTcSi-A1BUnI"
+  },
+  {
+    "nombre": "PlayFy Media",
+    "categoria": "Sin descarga",
+    "descripcion": "Reproductor multimedia ligero optimizado para televisores inteligentes.",
+    "imagen": "https://playfy.live/wp-content/uploads/2026/02/playfy-tv-apk-1.webp"
+  },
+  {
+    "nombre": "Utilidad Beta 18",
+    "categoria": "Sin descarga",
+    "descripcion": "Aplicación en fase de pruebas para evaluación de interfaz y rendimiento.",
+    "imagen": ""
+  },
+  {
+    "nombre": "Shamel Media Player",
+    "categoria": "Sin descarga",
+    "descripcion": "Reproductor de contenido audiovisual y gestor de listas personales.",
+    "imagen": "https://play-lh.googleusercontent.com/MtDUYH3F_jAoE9nD69lxoSoVJlqiY7PJIEadNkLoVb4yH8pei9LyKkfM78prN7PgU0-m1DjmEnKjoIt7bU37QA"
+  },
+  {
+    "nombre": "Herramienta Sistema 8.1",
+    "categoria": "Sin descarga",
+    "descripcion": "Módulo de pruebas y utilidades generales del sistema.",
+    "imagen": ""
+  }
+]
