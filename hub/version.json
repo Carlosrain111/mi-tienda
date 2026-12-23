@@ -1,7 +1,7 @@
 {
-    "codigo": 2,
-    "nombre": "1.1",
-    "apk": "https://raw.githubusercontent.com/Carlosrain111/mi-tienda/main/hub/hub-2.apk",
-    "sha256": "a6d23be65cc48edb97687053ae6ad09282af8f62fc48f83250e16c8eb1522357",
-    "notas": "Botón de VPN e indicador."
+    "codigo": 3,
+    "nombre": "1.2",
+    "apk": "https://raw.githubusercontent.com/Carlosrain111/mi-tienda/main/hub/hub-3.apk",
+    "sha256": "b885ecdc739bc6024c7964931345a699e126e7ba6de859bd18a6da4388f65204",
+    "notas": "Código de acceso la primera vez."
 }
