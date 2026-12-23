@@ -1,0 +1,73 @@
+# Pone como código de acceso del hub el que haya en el secreto CODIGO_ACCESO.
+# El código no se escribe nunca aquí: el repositorio es público.
+#
+# Para cambiarlo:
+#   1. Settings > Secrets and variables > Actions > CODIGO_ACCESO > editar.
+#   2. Actions > Cambiar código de acceso > Run workflow.
+name: Cambiar código de acceso
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *" # Por si se cambia el secreto y se olvida el paso 2.
+
+permissions:
+  contents: write
+
+concurrency: cambiar-codigo
+
+jobs:
+  cambiar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publicar la huella del código
+        env:
+          CODIGO: ${{ secrets.CODIGO_ACCESO }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          cat > cambiar.py <<'PY'
+          import base64, hashlib, hmac, json, os, subprocess, sys
+
+          RUTA = f"repos/{os.environ['REPO']}/contents/hub/acceso.json"
+          ITERACIONES = 210_000
+
+          def huella(codigo, sal, iteraciones):
+              return hashlib.pbkdf2_hmac("sha1", codigo.encode(), sal, iteraciones, 32)
+
+          def gh(*args, entrada=None):
+              return subprocess.run(["gh", "api", *args], input=entrada, capture_output=True, text=True)
+
+          codigo = os.environ["CODIGO"].strip()
+          if not codigo:
+              print("::warning::Falta el secreto CODIGO_ACCESO. No se ha cambiado nada.")
+              sys.exit(0)
+          if len(codigo) < 8 or any(not "!" <= c <= "~" for c in codigo):
+              sys.exit("::error::El código debe tener 8 caracteres o más, sin espacios, acentos ni ñ.")
+
+          cuerpo = {"message": "Cambia el código de acceso", "branch": "main"}
+          actual = gh(RUTA + "?ref=main")
+          if actual.returncode == 0:
+              archivo = json.loads(actual.stdout)
+              cuerpo["sha"] = archivo["sha"]
+              try:
+                  a = json.loads(base64.b64decode(archivo["content"]))
+                  puesta = huella(codigo, base64.b64decode(a["sal"]), a["iteraciones"])
+                  if hmac.compare_digest(puesta, base64.b64decode(a["huella"])):
+                      print("::notice::Este código ya estaba puesto. No se ha cambiado nada.")
+                      sys.exit(0)
+              except (ValueError, KeyError, TypeError):
+                  pass  # Un archivo estropeado se sustituye.
+          elif "HTTP 404" not in actual.stderr:
+              sys.exit("::error::No se ha podido leer acceso.json: " + actual.stderr)
+
+          sal = os.urandom(16)
+          b64 = lambda b: base64.b64encode(b).decode()
+          nuevo = {"iteraciones": ITERACIONES, "sal": b64(sal), "huella": b64(huella(codigo, sal, ITERACIONES))}
+          cuerpo["content"] = b64((json.dumps(nuevo) + "\n").encode())
+          r = gh("-X", "PUT", RUTA, "--input", "-", entrada=json.dumps(cuerpo))
+          if r.returncode:
+              sys.exit("::error::No se ha podido guardar: " + r.stderr)
+          print("::notice::Código cambiado. En unos 5 minutos lo pedirá el hub.")
+          PY
+          python3 cambiar.py
