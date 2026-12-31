@@ -1,7 +1,7 @@
 {
-    "codigo": 8,
-    "nombre": "1.7",
-    "apk": "https://raw.githubusercontent.com/Carlosrain111/mi-tienda/main/hub/hub-8.apk",
-    "sha256": "25aaf858a5ac2c3f5ebd560abd00458f0e4c8b42eea24684b5347516af1ec6f3",
+    "codigo": 9,
+    "nombre": "1.8",
+    "apk": "https://raw.githubusercontent.com/Carlosrain111/mi-tienda/main/hub/hub-9.apk",
+    "sha256": "27cd9a0c1686cbffe4d4a8bb1d296a17e29e2542a884d223ce77d6010d27e807",
     "notas": "Mejoras en el panel de administración."
 }
