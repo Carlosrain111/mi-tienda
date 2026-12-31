@@ -1,7 +1,7 @@
 {
-    "codigo": 5,
-    "nombre": "1.4",
-    "apk": "https://raw.githubusercontent.com/Carlosrain111/mi-tienda/main/hub/hub-5.apk",
-    "sha256": "c1c9c37a9c1443c2efad263af7d4dad29afba26c1fa3c27c4a7df4569ff1f91e",
-    "notas": "Pantalla de inicio con tus apps favoritas."
+    "codigo": 6,
+    "nombre": "1.5",
+    "apk": "https://raw.githubusercontent.com/Carlosrain111/mi-tienda/main/hub/hub-6.apk",
+    "sha256": "ec183ed815b2cafab11550b55c1d21af0543285d09b1b276e5dbf9489ae5c340",
+    "notas": "Blog, buscador, avisos y aspecto a tu gusto."
 }
