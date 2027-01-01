@@ -1,14 +1,5 @@
 [
   {
-    "nombre": "Moonlight",
-    "categoria": "Vídeo y juegos",
-    "descripcion": "Juega en la tele o el móvil a los juegos de tu PC.",
-    "imagen": "https://f-droid.org/repo/com.limelight/en-US/icon_DJmnYRYXcS7g8UuiucuAUAvcERFj-WviJRJbXb1Hkmg=.png",
-    "apk": "https://f-droid.org/repo/com.limelight_315.apk",
-    "paquete": "com.limelight",
-    "version": 315
-  },
-  {
     "nombre": "Stremio",
     "categoria": "Vídeo y juegos",
     "descripcion": "Organiza las películas, series y canales que sigues y los reproduce desde los complementos que tú añadas.",
