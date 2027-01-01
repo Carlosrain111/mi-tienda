@@ -1,14 +1,5 @@
 [
   {
-    "nombre": "Jellyfin TV",
-    "categoria": "Vídeo y juegos",
-    "descripcion": "Ve en la tele las películas, series y música que guardas en tu propio servidor Jellyfin.",
-    "imagen": "https://f-droid.org/repo/org.jellyfin.androidtv/en-US/icon_WNAOP6fEejq3JZi4eaiyummteKMOE_-M95RYCVQtFro=.png",
-    "apk": "https://f-droid.org/repo/org.jellyfin.androidtv_200299.apk",
-    "paquete": "org.jellyfin.androidtv",
-    "version": 200299
-  },
-  {
     "nombre": "Moonlight",
     "categoria": "Vídeo y juegos",
     "descripcion": "Juega en la tele o el móvil a los juegos de tu PC.",
