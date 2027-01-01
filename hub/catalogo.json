@@ -45,5 +45,18 @@
     "apk": "https://f-droid.org/repo/org.fdroid.fdroid_2000053.apk",
     "paquete": "org.fdroid.fdroid",
     "version": 2000053
+  },
+  {
+    "nombre": "DixMax TV",
+    "categoria": "Otras",
+    "descripcion": "",
+    "imagen": "https://raw.githubusercontent.com/Carlosrain111/mi-tienda/main/hub/imagenes/3176662f79c84f85.png",
+    "paquete": "com.dixmaxteam.dixmax.androidtv",
+    "apk": "https://github.com/Carlosrain111/mi-tienda/releases/download/com.dixmaxteam.dixmax.androidtv-315-13cb3cb70ab544e1/com.dixmaxteam.dixmax.androidtv-315.apk",
+    "version": 315,
+    "sha256": "0c0704c9296271363164ccc2bca9128f05e0e80c7f93cd7b59d691b19551c818",
+    "firmas": {
+      "0c0704c9296271363164ccc2bca9128f05e0e80c7f93cd7b59d691b19551c818": "650204279d4d005c16b0a86a3afb64d33ce5ca9b2d045d1f6f9538ad9cf9a9f4"
+    }
   }
 ]
