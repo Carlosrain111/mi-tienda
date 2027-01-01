@@ -20,15 +20,6 @@
     "paquete": "com.wiseplay"
   },
   {
-    "nombre": "F-Droid",
-    "categoria": "Herramientas",
-    "descripcion": "Catálogo de apps gratuitas y de código abierto.",
-    "imagen": "https://f-droid.org/repo/org.fdroid.fdroid/en-US/icon_0slNR8J9edqDZDoyWABFZrqQONU9EyiNVwM6B3Jui_Q=.png",
-    "apk": "https://f-droid.org/repo/org.fdroid.fdroid_2000053.apk",
-    "paquete": "org.fdroid.fdroid",
-    "version": 2000053
-  },
-  {
     "nombre": "DixMax TV",
     "categoria": "Otras",
     "descripcion": "",
